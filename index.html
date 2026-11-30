@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>노적봉, 이야기가 흐르는 곳</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b3a5c;--navy:#33446b;--blue:#5f7aa5;--paper:#fcf8f1;--cream:#f6f1ea;--gold:#c2a066;--rose:#e9b5bd;--muted:#76839a;--shadow:0 20px 50px #2b3a5c1f;
+--wave:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28'%3E%3Cg fill='%23dfe7f3' stroke='%236c86b0' stroke-width='1.3'%3E%3Ccircle cx='0' cy='28' r='28'/%3E%3Ccircle cx='56' cy='28' r='28'/%3E%3Ccircle cx='28' cy='14' r='28'/%3E%3C/g%3E%3Cg fill='none' stroke='%236c86b0' stroke-width='1.1' opacity='.7'%3E%3Ccircle cx='28' cy='14' r='20'/%3E%3Ccircle cx='28' cy='14' r='12'/%3E%3Ccircle cx='0' cy='28' r='20'/%3E%3Ccircle cx='0' cy='28' r='12'/%3E%3Ccircle cx='56' cy='28' r='20'/%3E%3Ccircle cx='56' cy='28' r='12'/%3E%3C/g%3E%3C/svg%3E")}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:'Noto Sans KR',sans-serif;line-height:1.75;min-height:100vh;background:var(--cream)}
+body:before{content:'';position:fixed;inset:0;z-index:-1;background:linear-gradient(#e6edf7d9,#f6f1eaf2 60%),url(assets/img/harbor.jpg) center top/cover}
+button{font:inherit;cursor:pointer}img{max-width:100%;display:block}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.petals i{position:absolute;top:-30px;color:var(--rose);opacity:.65;font-style:normal;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(60px,110vh) rotate(360deg)}}
+header,nav,main,footer{position:relative;z-index:1}
+header{padding:22px 6vw 6px}.head-inner{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font:700 19px 'Gowun Batang',serif;letter-spacing:.06em}.brand svg{width:54px;height:34px}.brand small{display:block;font:500 10px 'Noto Sans KR';letter-spacing:.24em;color:var(--blue)}.head-note{font:400 14px 'Gowun Batang',serif;color:var(--blue)}
+nav{position:sticky;top:10px;z-index:20;width:max-content;max-width:96vw;margin:8px auto 0;display:flex;gap:4px;padding:6px;background:#fffdf8e0;backdrop-filter:blur(14px);border:1px solid #fff;border-radius:40px;box-shadow:0 8px 28px #2b3a5c22;overflow-x:auto}
+nav button{flex:none;border:0;background:transparent;color:#6a7a93;padding:10px 20px;border-radius:30px;font-size:14px;font-weight:600;transition:.25s}nav button:hover{color:var(--ink)}nav button.active{background:var(--navy);color:#fff;box-shadow:0 6px 16px #33446b44}
+main{max-width:1100px;margin:0 auto;padding:30px 22px 130px}.panel{display:none}.panel.active{display:block;animation:appear .5s ease}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.frame{border-radius:28px;border:6px solid #fffdf8;box-shadow:var(--shadow),0 0 0 1px #d8cfbf;overflow:hidden;position:relative;background:#dce6f2}
+.hero{min-height:420px;display:flex;align-items:center}.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero:before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#e6edf7f0 0,#e6edf7c0 32%,#e6edf700 62%)}
+.hero-copy{position:relative;z-index:2;padding:40px 46px;max-width:540px}.eyebrow{font-size:11px;letter-spacing:.3em;color:var(--gold);font-weight:700}
+.hero h1{font:700 clamp(34px,6vw,60px)/1.18 'Gowun Batang',serif;margin:10px 0 12px;color:var(--navy)}.hero h1 em{display:block;font-style:normal;font-size:.42em;font-weight:400;color:var(--blue);letter-spacing:.06em;margin-top:8px;padding-top:12px;border-top:1px solid #5f7aa555}.hero p{margin:0;color:#3f5274;font-size:14px}
+.section-head{text-align:center;margin:56px 0 26px}.section-head small{letter-spacing:.3em;color:var(--gold);font-size:11px;font-weight:700}.section-head h2{font:700 34px 'Gowun Batang',serif;margin:4px 0 6px;color:var(--navy)}.section-head h2:after{content:'✿';display:block;font-size:14px;color:var(--rose);margin-top:4px}.section-head p{margin:0;color:var(--muted);font-size:14px}
+.top0{margin-top:14px}
+.book{display:grid;grid-template-columns:1fr 1fr;border-radius:26px;background:linear-gradient(90deg,#f7f1e6,#fffbf3 50%,#f7f1e6);box-shadow:var(--shadow),inset 0 0 0 1px #e3d9c6;position:relative;overflow:hidden}
+.book:before{content:'';position:absolute;left:50%;top:0;bottom:0;width:26px;margin-left:-13px;background:linear-gradient(90deg,#0000,#8a6f4a22,#0000);z-index:2}
+.illustration{margin:22px;border-radius:18px;overflow:hidden;background:#e4eaf1;box-shadow:0 10px 28px #2b3a5c26;min-height:340px;position:relative}.illustration img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-box{padding:34px 36px 28px 20px;display:flex;flex-direction:column;justify-content:center}
+.chapter{font-size:11px;letter-spacing:.22em;color:var(--gold);font-weight:700}.story-box h3{font:700 27px/1.35 'Gowun Batang',serif;margin:10px 0 14px;color:var(--navy);padding-bottom:12px;border-bottom:1px dashed #cdbfa5}.story-box p{white-space:pre-line;color:#51607a;font-size:15px;margin:0}
+.story-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{border:0;border-radius:30px;padding:11px 20px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;box-shadow:0 6px 14px #33446b30;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.light{background:#e9eef6;color:var(--ink);box-shadow:none}.btn.gold{background:linear-gradient(135deg,#d3b27a,#b99354)}
+.pager{display:flex;gap:7px;align-items:center}.pager span{width:8px;height:8px;background:#cfd8e4;border-radius:50%;transition:.3s}.pager span.on{width:24px;border-radius:10px;background:var(--gold)}
+.note{margin-top:14px;color:#9a9a96;font-size:11px}
+.feature-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.feature{padding:22px 18px;background:#fffdf8cc;border:1px solid #fff;border-radius:20px;text-align:center;box-shadow:0 10px 26px #2b3a5c14}.feature:before{content:'✦';display:block;color:var(--gold);margin-bottom:4px}.feature b{display:block;font:700 17px 'Gowun Batang';color:var(--navy)}.feature span{font-size:12px;color:var(--muted)}
+.music-banner{background:#e3e3f1}.music-banner img{width:100%;height:auto}
+.voice-row{display:flex;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:var(--muted);flex-wrap:wrap}.voice-row select{font:inherit;font-size:12px;padding:5px 10px;border-radius:20px;border:1px solid #d8cfbf;background:#fff;color:var(--ink);max-width:260px}
+.player-card{display:flex;align-items:center;gap:26px;margin:-28px 22px 22px;position:relative;z-index:3;padding:22px 30px;border-radius:26px;background:#fffbf4f2;border:1px solid #fff;box-shadow:var(--shadow)}
+.vinyl{width:112px;height:112px;flex:none;border-radius:50%;display:grid;place-items:center;background:repeating-radial-gradient(circle,#1d2333 0 2px,#2a3247 2px 4px);box-shadow:0 8px 20px #0004,inset 0 0 0 2px #0006;animation:spin 5s linear infinite paused}.vinyl img{width:46%;border-radius:50%}.vinyl.playing{animation-play-state:running}@keyframes spin{to{transform:rotate(360deg)}}
+.player-info{flex:1;min-width:0}.player-info small{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:700}.player-info h3{font:700 26px 'Gowun Batang';margin:2px 0;color:var(--navy)}.player-title{font-size:13px;color:var(--muted);font-weight:600}audio{width:100%;margin-top:10px;height:40px}
+.artist{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:center 20%;border:4px solid #fff;box-shadow:0 8px 20px #2b3a5c33;flex:none}
+.track-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 22px}
+.track{position:relative;border:1px solid #fff;background:#fffdf8d9;border-radius:20px;padding:22px 14px 18px;text-align:center;color:var(--ink);box-shadow:0 8px 22px #2b3a5c14;transition:.25s}.track:hover{transform:translateY(-4px)}
+.track .ico{display:block;font-size:26px;margin-bottom:4px}.track .num{font-size:10px;color:var(--gold);letter-spacing:.14em;font-weight:700}.track b{display:block;font:700 17px 'Gowun Batang';margin:4px 0 2px}.track small{font-size:11px;color:var(--muted)}
+.track.active{background:linear-gradient(160deg,#3b4d77,#27345a);color:#fff;box-shadow:0 14px 30px #27345a55}.track.active:before{content:'NOW PLAYING';position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:var(--paper);color:var(--navy);border:1px solid var(--navy);border-radius:20px;padding:0 10px;font-size:9px;letter-spacing:.12em;font-weight:700}.track.active small,.track.active .num{color:#d9e2f1}
+.lyrics{padding:20px 26px;border-radius:22px;background:#fffdf8cc;border:1px dashed #cdbfa5}.lyrics b{font:700 17px 'Gowun Batang';color:var(--navy)}.lyrics p{white-space:pre-line;font:400 15px/2 'Gowun Batang',serif;color:#51607a;margin:8px 0 0}
+.story-card{display:flex;gap:18px;align-items:center;margin-top:16px;padding:20px 26px;border-radius:22px;background:#fffdf8cc;border:1px solid #fff;box-shadow:0 10px 26px #2b3a5c14}.story-card img{width:130px;height:90px;object-fit:cover;border-radius:10px;border:4px solid #fff;transform:rotate(-3deg);box-shadow:0 6px 14px #0002}.story-card b{font:700 17px 'Gowun Batang';color:var(--navy)}.story-card p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.game-card{background:#fffbf4e6;border:1px solid #fff;border-radius:28px;box-shadow:var(--shadow);padding:22px;text-align:center}.game-top{display:flex;justify-content:center;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap}.badge{background:var(--navy);color:#fff;border-radius:30px;padding:6px 18px;font-weight:700;font-size:14px}
+.spot-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.spot{position:relative;border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:0 10px 24px #2b3a5c2e;cursor:crosshair;line-height:0}.spot img{width:100%;user-select:none;-webkit-user-drag:none}
+.mark{position:absolute;width:12%;aspect-ratio:1;border:3px solid #e0475b;border-radius:50%;transform:translate(-50%,-50%);animation:pop .4s}@keyframes pop{from{transform:translate(-50%,-50%) scale(2);opacity:0}}
+.miss{position:absolute;color:#e0475b;font:700 26px/1 sans-serif;transform:translate(-50%,-50%);animation:fade .7s forwards;pointer-events:none}@keyframes fade{to{opacity:0;transform:translate(-50%,-90%)}}
+.win{display:none;margin-top:14px;font:700 20px 'Gowun Batang';color:var(--navy)}
+.paint-wrap{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:start}.palette{display:flex;flex-direction:column;gap:10px;align-items:center;background:#fff9;padding:12px 8px;border-radius:20px}.sw{width:44px;height:36px;border-radius:50% 46% 52% 48%;border:3px solid #fff;box-shadow:0 3px 8px #0003;padding:0}.sw.on{outline:3px solid var(--navy)}
+.canvas-box{position:relative;border-radius:18px;overflow:hidden;border:5px solid #fff;box-shadow:0 10px 24px #2b3a5c2e;line-height:0;cursor:pointer;background:#fff}.canvas-box canvas,.canvas-box img{width:100%;height:auto}.canvas-box img{position:absolute;inset:0;mix-blend-mode:multiply;pointer-events:none}
+/* AR 의상 체험 */
+.ar-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:22px;align-items:start}
+.phone{background:linear-gradient(160deg,#2d3d5e,#202c47);border-radius:30px;padding:14px;box-shadow:var(--shadow)}
+.ar-view{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:#141e30}
+.ar-view img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+.ar-view .flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}.ar-view .flash.go{animation:flash .5s}@keyframes flash{30%{opacity:.9}}
+.ar-view:after{content:'';position:absolute;inset:12px;border:1px solid #ffffff66;border-radius:14px;pointer-events:none}
+.ar-tag{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:2;background:#fffbf4ee;color:var(--navy);border-radius:30px;padding:6px 20px;font:700 15px 'Gowun Batang';white-space:nowrap;box-shadow:0 4px 12px #0003}
+.ar-actions{display:flex;justify-content:center;align-items:center;gap:22px;padding:14px 0 4px}
+.shutter{width:62px;height:62px;border-radius:50%;border:4px solid #fff;background:#ffffff33;padding:0;box-shadow:0 0 0 3px #ffffff40}.shutter:active{transform:scale(.92)}
+.round{width:44px;height:44px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:18px}
+.costume-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.costume{border:3px solid #fff;border-radius:18px;overflow:hidden;padding:0;background:#fff;position:relative;box-shadow:0 8px 20px #2b3a5c1f;transition:.2s}.costume:hover{transform:translateY(-3px)}
+.costume img{width:100%;aspect-ratio:4/5;object-fit:cover}.costume span{position:absolute;left:8px;right:8px;bottom:8px;background:#fffbf4ee;color:var(--navy);border-radius:20px;padding:3px 4px;font:700 12px 'Gowun Batang'}
+.costume.active{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold),0 10px 24px #2b3a5c33}
+.howto{margin-top:16px;padding:18px 22px;border-radius:20px;background:#fffbf4e6;border:1px solid #fff;box-shadow:0 10px 26px #2b3a5c14;font-size:13px;color:#51607a}.howto b{font:700 16px 'Gowun Batang';color:var(--navy)}.howto ol{margin:6px 0 0;padding-left:20px}
+.photo-strip{display:none;margin-top:22px;text-align:center}.photo-strip h3{font:700 22px 'Gowun Batang';color:var(--navy);margin:0 0 12px}
+.photos{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}.polaroid{background:#fff;padding:8px 8px 30px;box-shadow:0 10px 24px #2b3a5c33;width:150px;position:relative;animation:pop2 .5s}.polaroid:nth-child(odd){transform:rotate(-3deg)}.polaroid:nth-child(even){transform:rotate(3deg)}
+.polaroid img{width:100%;aspect-ratio:3/4;object-fit:cover}.polaroid figcaption{position:absolute;left:0;right:0;bottom:6px;font:700 12px 'Gowun Batang';color:var(--navy)}@keyframes pop2{from{opacity:0;transform:translateY(-20px) scale(.8)}}
+/* 축음기 안내판 */
+.gramo{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:22px;align-items:start}
+.viewer{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#ffffff,#dfe7f3 70%);border:6px solid #fffdf8;box-shadow:var(--shadow),0 0 0 1px #d8cfbf;aspect-ratio:1/1}
+.viewer model-viewer{width:100%;height:100%;--poster-color:transparent;background:transparent}
+.viewer .vtip{position:absolute;left:14px;top:14px;z-index:2;background:#fffbf4e6;border-radius:20px;padding:5px 14px;font-size:12px;color:var(--muted);pointer-events:none}
+.viewer .vbtns{position:absolute;right:12px;bottom:12px;z-index:2;display:flex;gap:6px}
+.viewer .vbtns button{border:0;border-radius:20px;padding:7px 12px;background:#fffbf4ee;color:var(--navy);font-size:12px;font-weight:600;box-shadow:0 3px 10px #0002}
+.model-fallback{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;color:var(--muted);font-size:13px;z-index:3;background:#eef2f8}
+.model-fallback.show{display:flex}.model-fallback b{font:700 18px 'Gowun Batang';color:var(--navy)}
+.model-fallback label{cursor:pointer}
+.hotspot{border:0;background:var(--navy);color:#fff;border-radius:20px;padding:5px 12px;font:700 12px 'Noto Sans KR';box-shadow:0 4px 12px #0004;white-space:nowrap;animation:bob 1.6s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-4px)}}
+.side{display:flex;flex-direction:column;gap:16px}
+.crank-card{background:#fffbf4e6;border:1px solid #fff;border-radius:26px;box-shadow:var(--shadow);padding:20px;display:flex;align-items:center;gap:18px}
+.crank{position:relative;width:128px;height:128px;flex:none;border-radius:50%;background:radial-gradient(circle,#f3e3c3 0 26%,#b88a4e 27% 31%,#6b4a2b 32% 60%,#4b321c 61%);box-shadow:0 10px 24px #4b321c55,inset 0 0 0 3px #0003;touch-action:none;cursor:grab;user-select:none}
+.crank:active{cursor:grabbing}
+.crank svg.ring{position:absolute;inset:-7px;width:142px;height:142px;transform:rotate(-90deg);pointer-events:none}
+.crank .arm{position:absolute;left:50%;top:50%;width:0;height:0}
+.crank .arm i{position:absolute;left:-5px;top:-54px;width:10px;height:54px;border-radius:6px;background:linear-gradient(90deg,#d8b06a,#a07434)}
+.crank .arm b{position:absolute;left:-13px;top:-70px;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8a5a35,#4a2a14);box-shadow:0 3px 6px #0006}
+.crank .hub{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px;border-radius:50%;background:#d8b06a;box-shadow:inset 0 0 0 4px #a07434}
+.crank-info h3{font:700 21px 'Gowun Batang';color:var(--navy);margin:0 0 4px}.crank-info p{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.crank-state{font-size:12px;font-weight:700;color:var(--gold)}
+.led{background:#121722;border-radius:26px;padding:14px;box-shadow:var(--shadow);border:6px solid #3a2a1a}
+.led-screen{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#000}
+.led-screen img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s;filter:saturate(1.25) contrast(1.08)}
+.led-screen:after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle,#0000 58%,#0008 75%) 0 0/4px 4px}
+.led-screen .glow{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 40px #0009}
+.led-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;color:#c9d3e2;font-size:12px;flex-wrap:wrap}
+.led-bar .dots{display:flex;gap:5px}.led-bar .dots span{width:7px;height:7px;border-radius:50%;background:#ffffff33}.led-bar .dots span.on{background:#7cf1c0;box-shadow:0 0 6px #7cf1c0}
+.led-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.led-actions .btn{padding:8px 14px;font-size:12px}
+.thumbs{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+.thumbs div{position:relative;flex:none}.thumbs img{width:64px;height:48px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer}.thumbs img.on{border-color:#7cf1c0}
+.thumbs button{position:absolute;right:-5px;top:-5px;width:18px;height:18px;border-radius:50%;border:0;background:#e0475b;color:#fff;font-size:11px;line-height:18px;padding:0}
+.guide-text{margin-top:16px;padding:18px 22px;border-radius:20px;background:#fffdf8cc;border:1px dashed #cdbfa5;font-size:14px;color:#51607a}.guide-text b{font:700 16px 'Gowun Batang';color:var(--navy)}.guide-text p{margin:6px 0 0;white-space:pre-line}
+.sfx-toggle{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:1px solid #fff;background:#fffbf4ee;box-shadow:0 6px 18px #2b3a5c33;font-size:20px}
+@media(max-width:760px){.gramo{grid-template-columns:1fr}.crank-card{flex-direction:column;text-align:center}}
+.waves{position:fixed;left:0;right:0;bottom:0;height:84px;z-index:0;pointer-events:none;background:var(--wave) repeat-x bottom/56px 28px;opacity:.85;-webkit-mask:linear-gradient(0deg,#000 20%,#0000);mask:linear-gradient(0deg,#000 20%,#0000)}
+footer{text-align:center;padding:0 15px 46px;color:#7d8aa0;font:400 14px 'Gowun Batang',serif}footer span{color:var(--gold)}
+@media(max-width:760px){main{padding:20px 14px 120px}.hero{min-height:340px}.hero:before{background:linear-gradient(180deg,#e6edf7f2 0,#e6edf7b0 55%,#e6edf700)}.hero-copy{padding:26px 24px;align-self:flex-start}.book,.ar-wrap{grid-template-columns:1fr}.book:before{display:none}.illustration{min-height:230px;margin:16px 16px 0}.story-box{padding:22px 24px 26px}.track-grid{grid-template-columns:repeat(2,1fr)}.feature-strip{grid-template-columns:1fr}.head-note,.artist{display:none}.player-card{flex-direction:column;text-align:center;margin:-24px 12px 18px;padding:20px}nav button{padding:9px 12px;font-size:12px}.story-card img{width:96px}.spot-pair{gap:6px}.paint-wrap{grid-template-columns:1fr}.palette{flex-direction:row;flex-wrap:wrap;justify-content:center}.phone{max-width:380px;margin:auto}}
+</style>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4/dist/model-viewer.min.js"></script>
+</head>
+<body>
+<div class="petals" id="petals"></div>
+<header><div class="head-inner"><div class="brand"><svg viewBox="0 0 54 34"><path d="M2 22 Q14 4 27 5 Q40 4 52 22Z" fill="#4a6590"/><path d="M0 26q7-4 13 0t13 0 13 0 13 0M3 31q6-3 12 0t12 0 12 0 12 0" fill="none" stroke="#7b94b8" stroke-width="1.6"/></svg><div><small>MOKPO · NOJEOKBONG</small>목포, 오래된 이야기를 만나다</div></div><div class="head-note">바다와 노래가 머무는 곳</div></div></header>
+<nav><button class="active" data-tab="story">노적봉 이야기</button><button data-tab="music">목포의 눈물</button><button data-tab="gramophone">축음기 안내판</button><button data-tab="spot">틀린 그림 찾기</button><button data-tab="paint">색칠하기</button><button data-tab="ar">AR 의상 체험</button></nav>
+<main>
+
+<section id="story" class="panel active">
+ <div class="frame hero"><img src="assets/img/harbor.jpg" alt="수채화풍 노적봉과 목포 항구 풍경"><div class="hero-copy"><div class="eyebrow">A STORY OF MOKPO</div><h1>노적봉,<em>이야기가 시작되는 곳</em></h1><p>목포의 하늘 아래, 수많은 이야기가 머무는 언덕.<br>한 장씩 넘기며 만나는 역사와 기억.</p></div></div>
+ <div class="section-head"><small>STORY BOOK</small><h2>노적봉 이야기</h2><p>그림과 함께 목포에 전해지는 이야기를 읽어보세요.</p></div>
+ <div class="book"><div class="illustration"><img id="chapImg" src="assets/img/ch1-mountain.jpg" alt="노적봉 이야기 삽화"></div><article class="story-box"><div class="chapter" id="chapter"></div><h3 id="storyTitle"></h3><p id="storyText"></p><div class="story-controls"><div><button class="btn" id="readBtn">▶ 이야기 듣기</button> <button class="btn light" id="stopBtn">멈추기</button></div><div class="pager" id="dots"><span class="on"></span><span></span><span></span></div><div><button class="btn light" id="prevBtn">‹ 이전</button> <button class="btn gold" id="nextBtn">다음 이야기 ›</button></div></div><div class="voice-row">🔊 읽어주는 목소리 <select id="voiceSel" aria-label="읽어주는 목소리 선택"><option>기본 목소리</option></select></div><div class="note">※ 기기에 들어 있는 한국어 음성으로 읽어줍니다. Microsoft Edge에서 열면 더 자연스러운 목소리를 고를 수 있어요.</div></article></div>
+ <div class="feature-strip"><div class="feature"><b>역사와 전승</b><span>노적봉에 얽힌 이야기</span></div><div class="feature"><b>목포의 풍경</b><span>항구 도시의 오래된 기억</span></div><div class="feature"><b>노래로 이어지는 마음</b><span>목포의 눈물 감상하기</span></div></div>
+</section>
+
+<section id="music" class="panel">
+ <div class="section-head top0"><small>MUSIC ARCHIVE</small><h2>목포의 눈물</h2><p>한 곡의 노래, 네 가지 새로운 감상</p></div>
+ <div class="frame music-banner"><img src="assets/img/music-title.jpg" alt="목포의 눈물 제목과 노적봉 풍경 일러스트"></div>
+ <div class="player-card"><div class="vinyl" id="vinyl"><img src="assets/img/vinyl-label.png" alt=""></div><div class="player-info"><small>NOW PLAYING</small><h3>목포의 눈물</h3><div class="player-title" id="playerTitle">원곡 미리 듣기</div><audio id="audioPlayer" controls preload="none"><source id="audioSource" src="audio/original.mp3" type="audio/mpeg">브라우저가 오디오 재생을 지원하지 않습니다.</audio></div><img class="artist" src="assets/img/singer.jpg" alt="이난영을 표현한 일러스트"></div>
+ <div class="track-grid"><button class="track active" data-style="original"><span class="ico">♪</span><span class="num">01 / ORIGINAL</span><b>원곡</b><small>오래도록 사랑받은 선율</small></button><button class="track" data-style="cha"><span class="ico">💃</span><span class="num">02 / CHA-CHA</span><b>차차차 버전</b><small>경쾌한 라틴 리듬으로</small></button><button class="track" data-style="hiphop"><span class="ico">🎧</span><span class="num">03 / HIP-HOP</span><b>힙합 버전</b><small>현대적인 비트와 감각</small></button><button class="track" data-style="kids"><span class="ico">☺</span><span class="num">04 / KIDS</span><b>동요 버전</b><small>아이들도 쉽게 즐기는</small></button></div>
+ <div class="lyrics"><b>♪ 가사 보기</b><p id="lyricsText">사공의 뱃노래 가물거리며
+삼학도 파도 깊이 숨어드는데
+부두의 새아씨 아롱젖은 옷자락
+이별의 눈물이냐 목포의 설움
+
+삼백 년 원한 품은 노적봉 밑에
+임 자취 완연하다 애달픈 정조
+유달산 바람도 영산강을 안으니
+임 그려 우는 마음 목포의 노래
+
+깊은 밤 조각달은 흘러가는데
+어찌타 옛 상처가 새로워진가
+못 오는 임이면 이 마음도 보낼 것을
+항구에 맺은 절개 목포의 사랑</p></div>
+ <div class="story-card"><img src="assets/img/ch1-mountain.jpg" alt=""><div><b>이난영의 노래에서 시작된 목포의 이야기</b><p>“목포, 그리고 그 시절의 노래를 지금, 여기서 만나보세요.”<br><span style="font-size:11px;color:#9a9a96">차차차·힙합·동요 버전은 audio 폴더에 cha.mp3 / hiphop.mp3 / kids.mp3를 넣으면 재생됩니다.</span></p></div></div>
+</section>
+
+<section id="gramophone" class="panel">
+ <div class="section-head top0"><small>NOJEOKBONG GRAMOPHONE</small><h2>노적봉 축음기 안내판</h2><p>노적봉에 세워질 축음기 안내판을 이리저리 돌려보고, 손잡이를 돌려 안내 음성을 들어보세요.</p></div>
+ <div class="gramo">
+  <div class="viewer">
+   <model-viewer id="gramoModel" src="assets/model/gramophone.glb" alt="축음기 모양 노적봉 안내판 3D 모델" camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="1" shadow-softness=".8" exposure="1.05" environment-image="neutral" camera-orbit="25deg 75deg auto" interaction-prompt="auto" touch-action="pan-y">
+    <button class="hotspot" slot="hotspot-crank" data-position="0.43 0.37 0.03" data-normal="1 0 0">손잡이를 돌려보세요 ↻</button>
+   </model-viewer>
+   <div class="vtip">드래그해서 돌리고, 휠·두 손가락으로 확대해요</div>
+   <div class="vbtns"><button id="spinToggle">⏸ 자동 회전</button><button id="viewReset">↺ 처음 각도</button></div>
+   <div class="model-fallback" id="modelFallback"><b>3D 모델을 불러오지 못했어요</b><span>VS Code Live Server 같은 웹 서버로 열면 바로 보여요.<br>지금 보려면 모델 파일을 직접 골라주세요.</span><label class="btn gold">모델 파일(.glb) 열기<input type="file" id="modelPick" accept=".glb,.gltf" hidden></label></div>
+  </div>
+  <div class="side">
+   <div class="crank-card">
+    <div class="crank" id="crank" role="slider" aria-label="축음기 손잡이 돌리기" tabindex="0"><svg class="ring" viewBox="0 0 142 142"><circle cx="71" cy="71" r="66" fill="none" stroke="#e8dcc4" stroke-width="6"/><circle id="crankRing" cx="71" cy="71" r="66" fill="none" stroke="#c2a066" stroke-width="6" stroke-linecap="round" stroke-dasharray="414.7" stroke-dashoffset="414.7"/></svg><div class="arm" id="crankArm"><i></i><b></b></div><div class="hub"></div></div>
+    <div class="crank-info"><h3>손잡이를 돌려보세요!</h3><p>동그란 손잡이를 잡고 한 바퀴 빙 돌리면 축음기에서 안내 음성이 흘러나와요.</p><div class="crank-state" id="crankState">한 바퀴 돌리면 시작해요</div><div style="margin-top:10px"><button class="btn light" id="guideStop">■ 안내 멈추기</button></div></div>
+   </div>
+   <div class="led">
+    <div class="led-screen"><img id="ledImg" src="assets/led/nojeokbong-photo.jpg" alt="LED 안내판 화면"><div class="glow"></div></div>
+    <div class="led-bar"><span id="ledCap">● 노적봉</span><div class="dots" id="ledDots"></div></div>
+    <div class="thumbs" id="ledThumbs"></div>
+    <div class="led-actions"><label class="btn gold">사진 올리기<input type="file" id="ledUpload" accept="image/*" multiple hidden></label><button class="btn light" id="ledPaint">내 색칠 그림 가져오기</button></div>
+   </div>
+  </div>
+ </div>
+ <div class="guide-text"><b>🔊 안내 음성 내용</b><p id="guideText"></p></div>
+</section>
+<section id="spot" class="panel">
+ <div class="section-head top0"><small>FIND THE DIFFERENCE</small><h2>틀린 그림 찾기</h2><p>두 그림의 다른 부분 5곳을 모두 찾아보세요! 어느 쪽 그림을 눌러도 돼요.</p></div>
+ <div class="game-card"><div class="game-top"><span class="badge">찾은 개수 <span id="found">0</span> / 5</span><button class="btn light" id="resetSpot">↻ 다시하기</button></div>
+ <div class="spot-pair"><div class="spot" id="spotA"><img src="assets/img/spot_a.jpg" alt="원본 그림"></div><div class="spot" id="spotB"><img src="assets/img/spot_b.jpg" alt="틀린 그림"></div></div>
+ <div class="win" id="winMsg">🎉 모두 찾았어요! 노적봉 탐험가 인정!</div></div>
+</section>
+
+<section id="paint" class="panel">
+ <div class="section-head top0"><small>COLORING</small><h2>직접 색칠해보세요!</h2><p>색을 고르고 칠하고 싶은 칸을 눌러보세요.</p></div>
+ <div class="game-card"><div class="paint-wrap"><div class="palette" id="palette"></div><div class="canvas-box" id="canvasBox"><canvas id="paintCv"></canvas><img id="lineImg" src="assets/img/line.png" alt="색칠 도안"></div></div>
+ <div class="game-top" style="margin:16px 0 0"><button class="btn light" id="resetPaint">↻ 다시 그리기</button><button class="btn" id="paintToLed">축음기 LED판에 보내기</button><button class="btn gold" id="savePaint">내 그림 저장하기 ↓</button></div></div>
+</section>
+
+<section id="ar" class="panel">
+ <div class="section-head top0"><small>TIME TRAVEL PHOTO</small><h2>다양한 복장으로 변신해보세요!</h2><p>원하는 복장을 선택하고, 사진을 찍어보세요.</p></div>
+ <div class="ar-wrap">
+  <div class="phone"><div class="ar-view"><img id="arImg" src="assets/ar/yisunsin.jpg" alt="이순신 장군 복장 체험"><div class="flash" id="flash"></div><div class="ar-tag" id="arTag">이순신 장군</div></div>
+   <div class="ar-actions"><button class="round" id="arPrev" aria-label="이전 복장">‹</button><button class="shutter" id="shutter" aria-label="사진 찍기"></button><button class="round" id="arNext" aria-label="다음 복장">›</button></div></div>
+  <div><div class="costume-grid" id="costumes"></div>
+   <div class="howto"><b>이렇게 즐겨요!</b><ol><li>복장을 선택하면 화면이 바뀌어요.</li><li>가운데 셔터 버튼으로 사진을 찍어요.</li><li>찍은 사진은 아래에 모이고, 눌러서 저장할 수 있어요.</li></ol></div></div>
+ </div>
+ <div class="photo-strip" id="photoStrip"><h3>이런 사진이 나왔어요!</h3><div class="photos" id="photos"></div></div>
+</section>
+
+</main>
+<footer><span>✦</span> 목포, 그 순간을 기억하다 <span>✦</span></footer>
+<div class="waves"></div>
+<button class="sfx-toggle" id="sfxToggle" aria-label="효과음 켜기/끄기">🔊</button>
+<script>
+const $=id=>document.getElementById(id);
+const speak=('speechSynthesis'in window);const hush=()=>{if(speak)speechSynthesis.cancel()};
+
+// ---- 효과음 (파일 없이 브라우저에서 직접 만들어 냄)
+const SFX=(()=>{let ctx=null,on=true;try{on=localStorage.getItem('nojeok-sfx')!=='off'}catch(e){}
+ function ac(){if(!ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ctx=new C()}if(ctx.state==='suspended')ctx.resume();return ctx}
+ function tone(freq,start,dur,type='sine',vol=.15,slideTo){const c=ac();if(!c||!on)return;const t=c.currentTime+start,o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.setValueAtTime(freq,t);if(slideTo)o.frequency.exponentialRampToValueAtTime(slideTo,t+dur);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur+.05)}
+ return{
+  click(){tone(1100,0,.06,'sine',.06,700)},
+  tick(){tone(2400,0,.03,'square',.03)},
+  correct(){tone(880,0,.14,'triangle',.18);tone(1318,.1,.28,'triangle',.18)},
+  wrong(){tone(220,0,.28,'sawtooth',.07,120);tone(180,.02,.3,'square',.04,100)},
+  win(){[523,659,784,1047].forEach((f,i)=>tone(f,i*.12,.3,'triangle',.16));[1568,2093,2637].forEach((f,i)=>tone(f,.5+i*.08,.35,'sine',.08))},
+  start(){tone(392,0,.18,'triangle',.12);tone(587,.12,.3,'triangle',.12)},
+  get on(){return on},toggle(){on=!on;try{localStorage.setItem('nojeok-sfx',on?'on':'off')}catch(e){}return on}}})();
+$('sfxToggle').textContent=SFX.on?'🔊':'🔇';
+$('sfxToggle').onclick=e=>{e.stopPropagation();$('sfxToggle').textContent=SFX.toggle()?'🔊':'🔇';SFX.click()};
+// 페이지 어디를 눌러도 '톡' 소리 (틀린 그림·손잡이·효과음 버튼은 자기 소리를 따로 냄)
+document.addEventListener('pointerdown',e=>{if(e.target.closest('.spot,.crank,#sfxToggle,model-viewer'))return;SFX.click()},true);
+
+// ---- 탭
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===b.dataset.tab));hush();window.scrollTo({top:0,behavior:'smooth'})});
+
+// ---- 이야기
+const stories=[
+ {img:'ch1-mountain',chapter:'CHAPTER 01 · MOUNTAIN',title:'목포를 내려다보는 봉우리',text:'목포 시내를 굽어보는 노적봉. 바다와 항구를 품은 이 봉우리는 오랜 세월 목포 사람들의 곁을 지켜왔습니다.\n\n이곳에는 임진왜란 당시 이순신 장군과 관련된 이야기가 전해집니다.'},
+ {img:'ch2-yisunsin',chapter:'CHAPTER 02 · LEGEND',title:'노적봉에 전해지는 이야기',text:'지역에 전해지는 이야기에는 이순신 장군이 노적봉을 군량미가 쌓인 것처럼 보이게 해 적을 속였다는 내용이 담겨 있습니다.\n\n이 이야기는 위기를 헤쳐 나가려는 지혜와 용기를 오늘날까지 전하고 있습니다. 역사적 기록과 지역 전승은 구분해 살펴볼 필요가 있습니다.'},
+ {img:'ch3-singer',chapter:'CHAPTER 03 · SONG',title:'노래가 된 목포의 기억',text:'시간이 흘러도 목포를 떠올리게 하는 노래가 있습니다. 바로 이난영이 부른 목포의 눈물입니다.\n\n노래에 담긴 애틋한 정서와 항구 도시의 풍경은 세대를 넘어 목포를 기억하게 합니다. 오늘 이곳에서 노래와 함께 목포의 이야기를 만나보세요.'}
+];let current=0;
+function showStory(){const s=stories[current];$('chapter').textContent=s.chapter;$('storyTitle').textContent=s.title;$('storyText').textContent=s.text;$('chapImg').src='assets/img/'+s.img+'.jpg';document.querySelectorAll('#dots span').forEach((d,i)=>d.classList.toggle('on',i===current));hush()}
+$('nextBtn').onclick=()=>{current=(current+1)%stories.length;showStory()};$('prevBtn').onclick=()=>{current=(current+stories.length-1)%stories.length;showStory()};
+// 기기에 있는 한국어 목소리 중 가장 자연스러운 것을 자동으로 고르고, 직접 바꿀 수도 있게 함
+let koVoices=[],voice=null;
+function voiceScore(v){const n=v.name;let s=0;if(/Natural|Neural|Online/i.test(n))s+=100;if(/SunHi|InJoon|Hyunsu|Yuna|Google/i.test(n))s+=40;if(!v.localService)s+=10;return s}
+function loadVoices(){if(!speak)return;const all=speechSynthesis.getVoices().filter(v=>/^ko/i.test(v.lang));if(!all.length)return;koVoices=all.sort((a,b)=>voiceScore(b)-voiceScore(a));
+ let saved=null;try{saved=localStorage.getItem('nojeok-voice')}catch(e){}
+ voice=koVoices.find(v=>v.name===saved)||koVoices[0];
+ const sel=$('voiceSel');sel.innerHTML='';koVoices.forEach(v=>{const o=document.createElement('option');o.value=v.name;o.textContent=v.name.replace(/^Microsoft\s*/,'').replace(/\s*-\s*Korean.*$/,'')+(voiceScore(v)>=100?' ★':'');if(v===voice)o.selected=true;sel.appendChild(o)})}
+if(speak){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+$('voiceSel').onchange=e=>{voice=koVoices.find(v=>v.name===e.target.value)||voice;try{localStorage.setItem('nojeok-voice',voice.name)}catch(_){}};
+$('readBtn').onclick=()=>{if(!speak){alert('이 브라우저는 음성 읽기를 지원하지 않습니다.');return}hush();const s=stories[current];
+ // 문단마다 나눠 읽으면 끊김 없이 더 자연스럽게 들림
+ [s.title].concat(s.text.split(/\n+/)).filter(Boolean).forEach(t=>{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';if(voice)u.voice=voice;u.rate=voice&&voiceScore(voice)>=100?1:.95;u.pitch=1;speechSynthesis.speak(u)})};
+$('stopBtn').onclick=hush;showStory();
+
+// ---- 음악
+const names={original:'원곡',cha:'차차차 버전',hiphop:'힙합 버전',kids:'동요 버전'};const ap=$('audioPlayer'),vn=$('vinyl');
+document.querySelectorAll('.track').forEach(b=>b.onclick=()=>{document.querySelectorAll('.track').forEach(x=>x.classList.toggle('active',x===b));$('playerTitle').textContent=names[b.dataset.style]+' 미리 듣기';ap.pause();$('audioSource').src='audio/'+b.dataset.style+'.mp3';ap.load()});
+ap.onplay=()=>vn.classList.add('playing');ap.addEventListener('error',()=>{$('playerTitle').textContent=$('playerTitle').textContent.replace(/ 미리 듣기.*$/,'')+' · 아직 음원이 없어요'},true);ap.onpause=ap.onended=()=>vn.classList.remove('playing');
+
+// ---- 틀린 그림 찾기 (좌표는 그림 크기 대비 %)
+const hot=[[32.0,8.1],[41.9,45.0],[87.7,14.5],[64.8,10.9],[89.6,51.7]];let hit=new Set();
+function spotInit(){hit=new Set();$('found').textContent=0;$('winMsg').style.display='none';document.querySelectorAll('.mark,.miss').forEach(e=>e.remove())}
+['spotA','spotB'].forEach(id=>$(id).addEventListener('click',e=>{const r=$(id).getBoundingClientRect(),x=(e.clientX-r.left)/r.width*100,y=(e.clientY-r.top)/r.height*100;
+ const near=i=>Math.hypot((hot[i][0]-x)*r.width,(hot[i][1]-y)*r.height)/100<r.width*.07;
+ if(hot.some((p,i)=>hit.has(i)&&near(i))){SFX.click();return}   // 이미 찾은 곳은 그냥 넘어감
+ const k=hot.findIndex((p,i)=>!hit.has(i)&&near(i));
+ if(k<0){SFX.wrong();const m=document.createElement('div');m.className='miss';m.textContent='✕';m.style.left=x+'%';m.style.top=y+'%';$(id).appendChild(m);setTimeout(()=>m.remove(),700);return}
+ hit.add(k);['spotA','spotB'].forEach(s=>{const m=document.createElement('div');m.className='mark';m.style.left=hot[k][0]+'%';m.style.top=hot[k][1]+'%';$(s).appendChild(m)});
+ $('found').textContent=hit.size;if(hit.size===hot.length){SFX.correct();setTimeout(()=>SFX.win(),250);$('winMsg').style.display='block'}else SFX.correct()}));
+$('resetSpot').onclick=spotInit;
+
+// ---- 색칠하기
+const cv=$('paintCv'),pc=cv.getContext('2d',{willReadFrequently:true}),lineImg=new Image();let mask=null,color=[224,71,91];
+['#e0475b','#f4c542','#4f86d6','#9b86d9','#6fb36f','#f0a0c0','#8a5a3c','#f7f2ea'].forEach((c,i)=>{const b=document.createElement('button');b.className='sw'+(i?'':' on');b.style.background=c;b.onclick=()=>{document.querySelectorAll('.sw').forEach(x=>x.classList.remove('on'));b.classList.add('on');color=[1,3,5].map(n=>parseInt(c.substr(n,2),16))};$('palette').appendChild(b)});
+function clearPaint(){pc.fillStyle='#fff';pc.fillRect(0,0,cv.width,cv.height)}
+lineImg.onload=()=>{cv.width=lineImg.width;cv.height=lineImg.height;const o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;const oc=o.getContext('2d');oc.drawImage(lineImg,0,0);let d;try{d=oc.getImageData(0,0,o.width,o.height).data}catch(e){return}mask=new Uint8Array(o.width*o.height);for(let i=0;i<mask.length;i++)mask[i]=(d[i*4]*.3+d[i*4+1]*.59+d[i*4+2]*.11)>150?1:0;clearPaint()};lineImg.src='assets/img/line.png';
+$('canvasBox').addEventListener('click',e=>{if(!mask){alert('색칠하기는 웹 서버(또는 VS Code Live Server)로 열어야 작동해요.');return}const r=cv.getBoundingClientRect(),W=cv.width,H=cv.height,sx=Math.floor((e.clientX-r.left)/r.width*W),sy=Math.floor((e.clientY-r.top)/r.height*H);if(!mask[sy*W+sx])return;
+ const img=pc.getImageData(0,0,W,H),px=img.data,seen=new Uint8Array(W*H),st=[sy*W+sx];seen[st[0]]=1;
+ while(st.length){const p=st.pop(),x=p%W,i=p*4;px[i]=color[0];px[i+1]=color[1];px[i+2]=color[2];px[i+3]=255;
+  for(const q of[x>0?p-1:-1,x<W-1?p+1:-1,p-W,p+W])if(q>=0&&q<W*H&&!seen[q]&&mask[q]){seen[q]=1;st.push(q)}}
+ pc.putImageData(img,0,0)});
+$('resetPaint').onclick=clearPaint;
+$('savePaint').onclick=()=>{const o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;const c=o.getContext('2d');c.drawImage(cv,0,0);c.globalCompositeOperation='multiply';c.drawImage(lineImg,0,0);const a=document.createElement('a');a.download='my-nojeokbong.png';a.href=o.toDataURL();a.click()};
+
+// ---- AR 의상 체험 (이미지 선택 방식)
+const costumes=[['yisunsin','이순신 장군'],['japan','일본군'],['common','조선시대 평민'],['yangban','양반가댁 규수'],['navy','수군 복식'],['sapo','사포 복식']];let cIdx=0;
+costumes.forEach(([id,label],i)=>{const b=document.createElement('button');b.className='costume'+(i?'':' active');b.innerHTML='<img src="assets/ar/'+id+'.jpg" alt="'+label+'"><span>'+label+'</span>';b.onclick=()=>pick(i);$('costumes').appendChild(b)});
+function pick(i){cIdx=(i+costumes.length)%costumes.length;const[id,label]=costumes[cIdx];const im=$('arImg');im.style.opacity=0;setTimeout(()=>{im.src='assets/ar/'+id+'.jpg';im.alt=label+' 복장 체험';im.style.opacity=1},180);$('arTag').textContent=label;document.querySelectorAll('.costume').forEach((b,k)=>b.classList.toggle('active',k===cIdx))}
+$('arPrev').onclick=()=>pick(cIdx-1);$('arNext').onclick=()=>pick(cIdx+1);
+$('shutter').onclick=()=>{const f=$('flash');f.classList.remove('go');void f.offsetWidth;f.classList.add('go');const[id,label]=costumes[cIdx];
+ const fig=document.createElement('figure');fig.className='polaroid';fig.style.margin=0;fig.innerHTML='<a href="assets/ar/'+id+'.jpg" download="mokpo-'+id+'.jpg"><img src="assets/ar/'+id+'.jpg" alt="'+label+'"></a><figcaption>목포 노적봉 · '+label+'</figcaption>';
+ const ph=$('photos');ph.prepend(fig);while(ph.children.length>4)ph.lastChild.remove();$('photoStrip').style.display='block'};
+
+// ---- 축음기 안내판: 3D 모델
+const mv=$('gramoModel');let autoSpin=true;
+$('spinToggle').onclick=()=>{autoSpin=!autoSpin;autoSpin?mv.setAttribute('auto-rotate',''):mv.removeAttribute('auto-rotate');$('spinToggle').textContent=autoSpin?'⏸ 자동 회전':'▶ 자동 회전'};
+$('viewReset').onclick=()=>{mv.cameraOrbit='25deg 75deg auto';mv.fieldOfView='auto';mv.cameraTarget='auto auto auto';mv.resetTurntableRotation&&mv.resetTurntableRotation()};
+mv.addEventListener('error',()=>$('modelFallback').classList.add('show'));
+setTimeout(()=>{if(!customElements.get('model-viewer'))$('modelFallback').classList.add('show')},8000);
+$('modelPick').onchange=e=>{const f=e.target.files[0];if(!f)return;mv.src=URL.createObjectURL(f);$('modelFallback').classList.remove('show')};
+
+// ---- 축음기 안내판: 손잡이를 돌리면 안내 음성
+const guide='안녕하세요, 노적봉에 오신 것을 환영합니다.\n\n이곳 노적봉은 목포 시내와 바다를 내려다보는 작은 봉우리입니다. 임진왜란 때 이순신 장군이 이 봉우리를 짚과 이엉으로 덮어 군량미가 산처럼 쌓인 것처럼 꾸며 적을 물리쳤다는 이야기가 전해집니다.\n\n그리고 목포는 이난영의 노래 목포의 눈물이 탄생한 곳이기도 합니다. 옆 화면에서 목포 항구의 모습과 여러분이 색칠한 노적봉 그림을 함께 감상해 보세요.\n\n즐거운 시간 보내세요.';
+$('guideText').textContent=guide;
+let crankAngle=0,crankTotal=0,lastA=null,guidePlaying=false,lastTick=0;const ring=$('crankRing'),CIRC=414.7;
+function setCrank(){$('crankArm').style.transform='rotate('+crankAngle+'deg)';ring.style.strokeDashoffset=CIRC*(1-Math.min(crankTotal,360)/360)}
+function angleOf(e){const r=$('crank').getBoundingClientRect();return Math.atan2(e.clientY-(r.top+r.height/2),e.clientX-(r.left+r.width/2))*180/Math.PI+90}
+function startGuide(){if(guidePlaying)return;guidePlaying=true;SFX.start();$('crankState').textContent='♪ 안내 음성이 나오고 있어요';if(!autoSpin){autoSpin=true;mv.setAttribute('auto-rotate','');$('spinToggle').textContent='⏸ 자동 회전'}
+ if(!speak){$('crankState').textContent='이 브라우저는 음성 읽기를 지원하지 않아요';guidePlaying=false;return}
+ hush();const parts=guide.split(/\n+/).filter(Boolean);parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='ko-KR';if(typeof voice!=='undefined'&&voice)u.voice=voice;u.rate=.97;if(i===parts.length-1)u.onend=u.onerror=endGuide;speechSynthesis.speak(u)})}
+function endGuide(){guidePlaying=false;crankTotal=0;lastA=null;setCrank();$('crankState').textContent='다시 들으려면 한 바퀴 더 돌려요'}
+$('guideStop').onclick=()=>{hush();endGuide()};
+const ck=$('crank');
+ck.addEventListener('pointerdown',e=>{ck.setPointerCapture(e.pointerId);lastA=angleOf(e);SFX.tick()});
+ck.addEventListener('pointermove',e=>{if(lastA===null)return;const a=angleOf(e);let d=a-lastA;if(d>180)d-=360;if(d<-180)d+=360;lastA=a;crankAngle+=d;
+ if(!guidePlaying){crankTotal+=Math.abs(d);if(crankTotal>=360)startGuide();else $('crankState').textContent='조금만 더! '+Math.round(crankTotal/3.6)+'%'}
+ if(Math.abs(crankAngle-lastTick)>=30){lastTick=crankAngle;SFX.tick()}setCrank()});
+['pointerup','pointercancel'].forEach(t=>ck.addEventListener(t,()=>{lastA=null}));
+ck.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '||e.key==='ArrowRight'){e.preventDefault();crankAngle+=45;if(!guidePlaying){crankTotal+=45;if(crankTotal>=360)startGuide()}SFX.tick();setCrank()}});
+
+// ---- 축음기 안내판: LED 화면 (사진 올리기, 색칠 그림 보내기)
+let led=[{src:'assets/led/nojeokbong-photo.jpg',name:'노적봉',credit:'사진: 목포시청 공식블로그'},{src:'assets/led/harbor-photo.jpg',name:'목포 항구',credit:''},{src:'assets/led/yudalsan-photo.jpg',name:'유달산',credit:'사진: 한국민족문화대백과사전(한국학중앙연구원)'}],ledIdx=0,ledTimer=null;
+function ledShow(i){if(!led.length)return;ledIdx=(i+led.length)%led.length;const im=$('ledImg');im.style.opacity=0;setTimeout(()=>{im.src=led[ledIdx].src;im.alt='LED 화면: '+led[ledIdx].name;im.style.opacity=1},300);$('ledCap').textContent='● '+led[ledIdx].name+(led[ledIdx].credit?'  ·  '+led[ledIdx].credit:'');ledRender()}
+function ledRender(){$('ledDots').innerHTML=led.map((_,i)=>'<span class="'+(i===ledIdx?'on':'')+'"></span>').join('');
+ const th=$('ledThumbs');th.innerHTML='';led.forEach((it,i)=>{const d=document.createElement('div');d.innerHTML='<img src="'+it.src+'" alt="'+it.name+'" class="'+(i===ledIdx?'on':'')+'">'+(it.user?'<button aria-label="지우기">×</button>':'');d.querySelector('img').onclick=()=>{ledShow(i);ledLoop()};if(it.user)d.querySelector('button').onclick=()=>{led.splice(i,1);if(ledIdx>=led.length)ledIdx=0;ledShow(ledIdx)};th.appendChild(d)})}
+function ledLoop(){clearInterval(ledTimer);ledTimer=setInterval(()=>ledShow(ledIdx+1),4000)}
+function ledAdd(src,name){led.push({src,name,user:true});ledShow(led.length-1);ledLoop()}
+$('ledUpload').onchange=e=>{[...e.target.files].forEach(f=>{const rd=new FileReader();rd.onload=()=>ledAdd(rd.result,f.name);rd.readAsDataURL(f)});e.target.value=''};
+function paintedImage(){if(!mask)return null;const o=document.createElement('canvas');o.width=cv.width;o.height=cv.height;const c=o.getContext('2d');c.drawImage(cv,0,0);c.globalCompositeOperation='multiply';c.drawImage(lineImg,0,0);return o.toDataURL('image/jpeg',.9)}
+$('ledPaint').onclick=()=>{const u=paintedImage();if(!u){alert('먼저 색칠하기 탭에서 그림을 색칠해 주세요.');return}ledAdd(u,'내가 색칠한 노적봉')};
+$('paintToLed').onclick=()=>{const u=paintedImage();if(!u){alert('색칠하기가 아직 준비되지 않았어요. 웹 서버로 열어주세요.');return}ledAdd(u,'내가 색칠한 노적봉');document.querySelector('nav button[data-tab=gramophone]').click()};
+ledRender();ledLoop();
+
+// ---- 벚꽃잎
+const pt=$('petals');for(let i=0;i<14;i++){const s=document.createElement('i');s.textContent='✿';s.style.left=Math.random()*100+'%';s.style.fontSize=(10+Math.random()*12)+'px';s.style.animationDuration=(14+Math.random()*14)+'s';s.style.animationDelay=(-Math.random()*20)+'s';pt.appendChild(s)}
+window.addEventListener('pagehide',hush);
+</script></body></html>
